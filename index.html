@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Der Besuch der alten Dame</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="lernseite" data-screen="material">
+    <header class="header">
+      <div class="brand"><p class="eyebrow">Friedrich Dürrenmatt</p><h1><span>Der Besuch</span><em>der alten Dame</em></h1></div>
+      <div class="playbill-note"><p>Eine tragische Komödie</p><span>Deutsch / Alle drei Akte</span></div>
+      <button class="button download-button" type="button" data-download hidden>Notizen herunterladen</button>
+    </header>
+
+    <nav class="main-nav" aria-label="Bereiche">
+      <button type="button" data-material aria-current="page">Arbeitsblätter</button>
+      <button type="button" data-workshop aria-current="false">Notizen &amp; Hilfen</button>
+    </nav>
+
+    <div class="layout">
+      <aside class="sidebar" aria-label="Wähle ein Thema" hidden>
+        <h2>Wähle ein Thema</h2>
+        <div class="topic-list">
+          <button type="button" data-topic="einstieg" aria-pressed="false"><span>Einstieg und Claire</span><small>Arbeitsblätter 1 bis 7</small></button>
+          <button type="button" data-topic="claire" aria-pressed="false"><span>Claire und Ill</span><small>Arbeitsblätter 8 und 14</small></button>
+          <button type="button" data-topic="sprache" aria-pressed="false"><span>Die Rede des Bürgermeisters</span><small>Arbeitsblätter 9 bis 12</small></button>
+          <button type="button" data-topic="stadt" aria-pressed="false"><span>Güllen verändert sich</span><small>Arbeitsblätter 13, 15, 16 und 21</small></button>
+          <button type="button" data-topic="pfarrer" aria-pressed="false"><span>Der Pfarrer und Ill</span><small>Arbeitsblätter 17 bis 20</small></button>
+          <button type="button" data-topic="schluss" aria-pressed="false"><span>Der dritte Akt</span><small>Arbeitsblätter 22 bis 30</small></button>
+        </div>
+        <button class="button" type="button" data-material>Alle Arbeitsblätter</button>
+      </aside>
+
+      <main class="workspace">
+        <nav class="steps" aria-label="Deine Arbeitsschritte" hidden>
+          <button type="button" data-phase="anfang"><span class="step-number">1</span><span>Meine erste Meinung</span></button>
+          <button type="button" data-phase="ermitteln"><span class="step-number">2</span><span>Im Buch nachsehen</span></button>
+          <button type="button" data-phase="belege"><span class="step-number">3</span><span>Meine Notizen</span></button>
+          <button type="button" data-phase="abschluss"><span class="step-number">4</span><span>Meine Meinung danach</span></button>
+        </nav>
+        <div class="content">
+          <p id="context">Arbeitsblätter 1–30</p>
+          <h2 id="question">Arbeitsblätter</h2>
+          <div id="topic-material" class="topic-material" hidden></div>
+          <div id="statement-box" class="statement-box" hidden><p class="note-label">Diese Aussage untersuchst du:</p><p id="statement"></p></div>
+          <section id="view" aria-label="Dein Arbeitsbereich"><p class="intro">Die Arbeitsblätter werden geladen …</p></section>
+          <p id="message" role="status" aria-live="polite"></p>
+        </div>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <p id="save-status">Deine Einträge und Häkchen werden nur in diesem Browser auf diesem Gerät gespeichert.</p>
+      <p>Auf einem geteilten Gerät oder wenn du an einem anderen Gerät weiterarbeiten willst: Lade eine Sicherung herunter und öffne sie dort wieder.</p>
+      <div class="actions">
+        <button class="button" type="button" data-backup>Sicherung herunterladen</button>
+        <button class="button" type="button" data-import>Gespeicherte Arbeit öffnen</button>
+        <button class="link-button" type="button" data-reset>Neue Arbeit beginnen</button>
+      </div>
+      <p class="source">Arbeitsblätter: CheckDeutsch-Materialien. Die Seitenzahlen auf den Blättern gehören zur dort verwendeten Buchausgabe. In deinem Buch können sie anders sein.</p>
+    </footer>
+    <input id="import-file" type="file" accept=".json,application/json" hidden>
+  </div>
+  <noscript>Bitte aktiviere JavaScript. Die Arbeitsblätter findest du in IServ.</noscript>
+  <script src="app.js"></script>
+</body>
+</html>
